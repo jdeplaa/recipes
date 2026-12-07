@@ -2,5 +2,5 @@
 ## Ingredients
 * Avocado
 * Lime
-* Pepper
+* Chilly
 ## Instructions
